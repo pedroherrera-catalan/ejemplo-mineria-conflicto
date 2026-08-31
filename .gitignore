@@ -1,0 +1,29 @@
+# Entorno Python — 824 MB, se reconstruye con:
+#   python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Artefactos intermedios de LaTeX (el PDF final SÍ se versiona)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+*.bbl
+*.blg
+
+# macOS
+.DS_Store
+
+# Estado local de Claude Code
+.claude/scheduled_tasks.lock
+
+# Literatura académica: PDFs con copyright, varios de revistas de pago.
+# Son copias personales de trabajo — no redistribuirlas si este repo llega a
+# tener un remoto público. Quitar esta línea si el repo se queda siempre local.
+papers/
